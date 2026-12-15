@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# slides are not part of this repository
+slides_part/
+
+# regenerated whenever the Trixi notebook runs
+introduction_to_trixi/out/
+introduction_to_trixi/*.mp4
