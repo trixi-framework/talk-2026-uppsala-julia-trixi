@@ -354,6 +354,13 @@ chevron_mesh = UnstructuredMesh2D(joinpath(@__DIR__, "chevronBox_4x4.mesh"), per
 # ╔═╡ 6eaa6f23-8d3a-49d8-9e91-8caf3bd41191
 html"""<h1><center>"Classic" SBP solver</center></h1>"""
 
+# ╔═╡ 3aa4eca5-4c6c-49dc-84c4-a3411daca2f2
+html"""<ul style="font-size:1.2vw">
+<li> Pieces of Trixi.jl are composable</li>
+<li> Exchange the DGSEM for a finite difference SBP solver</li>
+<li> Boundary optimized SBP operators from <a href="https://doi.org/10.1016/j.jcp.2018.06.010">Mattsson et al. (2018)</a></li>
+"""  
+
 # ╔═╡ 67a3c969-e595-4f9e-9c98-7d44ae62521c
 begin
     # 4-8 order boundary optimized SBP operator with 18 nodes per direction
@@ -388,6 +395,12 @@ The movie stops when the time integration fails and shows the blown-up solution.
 
 # ╔═╡ 3346de7d-7018-4e37-a9ae-5e4e686589de
 html"""<h1><center>Upwind SBP solver</center></h1>"""
+
+# ╔═╡ 93edea73-b6d2-447c-b0ed-e0cba1a4e987
+html"""<ul style="font-size:1.2vw">
+<li> Same equations and domain but change the SBP solver</li>
+<li> Boundary optimized upwind SBP operators from <a href="https://doi.org/10.1016/j.jcp.2026.115399">Mattsson et al. (2026)</a></li>
+"""  
 
 # ╔═╡ 7dead903-1652-4e39-b170-3ee3951e4b43
 begin
@@ -3770,6 +3783,7 @@ version = "1.13.0+0"
 # ╟─82ecec66-bc2c-41c5-9976-38f348dfcdaf
 # ╠═24eb3a7e-58fc-404b-84d7-2267cec22836
 # ╟─6eaa6f23-8d3a-49d8-9e91-8caf3bd41191
+# ╟─3aa4eca5-4c6c-49dc-84c4-a3411daca2f2
 # ╠═67a3c969-e595-4f9e-9c98-7d44ae62521c
 # ╟─e7745a11-285b-47aa-a005-8ff3f6da9b73
 # ╠═e7de970d-9f03-4caa-9295-c19e199f20b6
@@ -3777,6 +3791,7 @@ version = "1.13.0+0"
 # ╠═9432084f-1d4c-48db-9d2f-33a7f30a30bd
 # ╟─b75e9625-e90c-4e10-a67e-192895df146e
 # ╟─3346de7d-7018-4e37-a9ae-5e4e686589de
+# ╟─93edea73-b6d2-447c-b0ed-e0cba1a4e987
 # ╠═7dead903-1652-4e39-b170-3ee3951e4b43
 # ╟─6a1e566d-5e9b-45cb-ad56-d364c4271b68
 # ╠═bf37f165-aa51-49b1-b82a-ed16c930cf99
